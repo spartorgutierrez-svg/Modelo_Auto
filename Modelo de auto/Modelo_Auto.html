@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRUD Productos</title>
+<link rel="stylesheet" href="../Modelo de auto/css/system.css">
+</head>
+<body>
+
+<h2>CRUD de Productos</h2>
+
+<input type="text" id="nombre" placeholder="Nombre del producto">
+<input type="number" id="precio" placeholder="Precio">
+<button onclick="agregar()">Guardar</button>
+
+<table border="1">
+<thead>
+<tr>
+<th>Producto</th>
+<th>Precio</th>
+<th>Acciones</th>
+</tr>
+</thead>
+<tbody id="tabla"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
